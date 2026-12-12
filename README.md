@@ -2,7 +2,7 @@
 
 **Software Engineer | Mobile & Front-End**
 
-I build and maintain Android apps with Flutter and Dart. At NTG Clarity, I work with cross-functional teams on mobile features, BLoC state management, REST API integration, debugging, and performance improvements. Before that, I worked as a freelance front-end developer with Angular.
+I build and maintain Android apps with Flutter and Dart. At NTG Clarity, I work with cross-functional teams on mobile features, State management, REST API integration, debugging, and performance improvements. Before that, I worked as a freelance front-end developer with Angular.
 
 ## Selected work
 
@@ -12,6 +12,6 @@ I build and maintain Android apps with Flutter and Dart. At NTG Clarity, I work 
 
 ## Tools and practices
 
-- **Mobile:** Flutter, Dart, Android, BLoC, and MVVM
-- **Integration and storage:** REST APIs, Firebase Authentication, and SharedPreferences
+- **Mobile:** Flutter, Dart, Android, State management, and MVVM
+- **Integration and storage:** REST APIs, Firebase Authentication, Supabase Authentication, and SharedPreferences
 - **Front-end and quality:** Angular, TypeScript, automated testing, and Git
