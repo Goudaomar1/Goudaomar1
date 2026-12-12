@@ -1,14 +1,17 @@
 # Omar Gouda
 
-Flutter developer with an Angular front-end background. I build mobile features from UI and state management through API integration, automated tests, and release builds.
+**Software Engineer | Mobile & Front-End**
+
+I build and maintain Android apps with Flutter and Dart. At NTG Clarity, I work with cross-functional teams on mobile features, BLoC state management, REST API integration, debugging, and performance improvements. Before that, I worked as a freelance front-end developer with Angular.
 
 ## Selected work
 
-- [Interactive Flutter résumé](https://goudaomar1.github.io/flutter-web-Resume/) · [Source](https://github.com/Goudaomar1/flutter-web-Resume): a Flutter web portfolio with shareable project links, keyboard navigation, and PDF export.
-- [Angular Market](https://github.com/Goudaomar1/Omar-user--market): a marketplace front-end sample built with Angular and TypeScript.
+- [Interactive Flutter résumé](https://goudaomar1.github.io/flutter-web-Resume/) · [Source](https://github.com/Goudaomar1/flutter-web-Resume): a web portfolio with shareable project links, keyboard navigation, and PDF export.
+- [Angular Market](https://github.com/Goudaomar1/Omar-user--market): a marketplace front end built with Angular and TypeScript.
+- [Your Own Music](https://github.com/Goudaomar1/Your-own-Music): an offline Android music player that keeps the active playback queue intact during library rescans.
 
-## What I work with
+## Tools and practices
 
-Flutter, Dart, BLoC/Cubit, REST APIs, and automated testing. For web front ends: Angular and TypeScript.
-
-Open to Flutter and front-end developer roles.
+- **Mobile:** Flutter, Dart, Android, BLoC, and MVVM
+- **Integration and storage:** REST APIs, Firebase Authentication, and SharedPreferences
+- **Front-end and quality:** Angular, TypeScript, automated testing, and Git
